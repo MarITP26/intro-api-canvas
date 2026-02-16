@@ -1,0 +1,33 @@
+/*****************************************************************
+ Archivo: estilos.css
+ Descripción:
+ Mejora visual del canvas agregando esquinas redondeadas,
+ sombra, borde café oscuro y relleno café claro.
+*****************************************************************/
+
+/* Estilo general del documento */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* ocupa toda la pantalla */
+    background-color: #f7f8f7; /* fondo suave */
+}
+
+
+/* Estilo del canvas */
+#Lienzo {
+
+    /* Color de relleno (café claro) */
+    background-color: #d2b48c;
+
+    /* Borde café oscuro */
+    border: 15px solid #5c4033;
+
+    /* Esquinas redondeadas */
+    border-radius: 25px;
+
+    /* Sombra suave */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
