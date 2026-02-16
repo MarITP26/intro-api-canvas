@@ -37,7 +37,7 @@ var ctx = canvas.getContext("2d");
 // Dibuja el fondo gris claro del canvas.
 // Esto permite visualizar claramente el área del lienzo.
 // -------------------------------------------------------------
-ctx.fillStyle = "#d2b48c"; // gris claro
+ctx.fillStyle = "#e60e0e"; // gris claro
 ctx.fillRect(0, 0, canvas.width, canvas.height);
 
 
